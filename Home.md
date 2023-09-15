@@ -8,12 +8,14 @@
 
 # Integreren
 
+Voor het deployen heb ik gebruik gemaakt van Vercel. 
+Daarop 
+
 # Testen
 Voor het testen heb ik eerst `Pagespeed Insights` gebruikt.
 
 <img width="1440" alt="Schermafbeelding 2023-09-14 om 11 33 46" src="https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/1cba6d4f-99a9-4403-8979-4fbb826a5be9">
 
 <img width="1440" alt="Schermafbeelding 2023-09-14 om 11 33 50" src="https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/58375b15-7184-4716-b3b0-1c29b2364fe7">
-
 
 [Pagespeed Insights resultaat](https://pagespeed.web.dev/analysis/https-svelte-visitekaartje-stefan-vercel-app/bkknrw05bt?form_factor=mobile )
