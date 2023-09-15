@@ -4,6 +4,7 @@
 
 
 # Bouwen
+<img width="805" alt="Schermafbeelding 2023-09-15 om 14 57 05" src="https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/21d3fb3a-830a-49c3-8bff-aa449dae7ab4">
 
 # Integreren
 
