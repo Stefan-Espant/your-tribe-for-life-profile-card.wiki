@@ -1,5 +1,8 @@
 # Analyseren
 
+Als eerste heb ik de documentatie van SvelteKit erbij gepakt. Hoe installeer ik op de juiste wijze en hoe richt ik deze correct in?
+
+
 # Ontwerpen
 
 
