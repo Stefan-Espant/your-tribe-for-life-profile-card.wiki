@@ -7,6 +7,11 @@ Voor het goed installeren gebruikte ik de volgende commando's `npm create svelte
 
 Voor het ontwerpen had ik eerst nog wat schetsen gemaakt. 
 
+![Schermafbeelding 2023-09-21 om 19 32 51](https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/902e8a25-1319-450b-992f-15003054ed4f)
+
+Ook had ik een nieuwe manier van schetsen toegepast: het datamodel. Het datamodel geeft duidelijk weer welke elementen er in moeten komen en dat de pagina sowieso een `unique identity` nodig heeft.
+
+![Schermafbeelding 2023-09-21 om 19 30 08](https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/464bc73f-759a-4115-a6dc-e87908b4540b)
 
 # Bouwen
 Als eerst ontdekte ik dat in prismic afbeeldingen een `width` en `height` meegegeven kon worden. Die endpoints kon ik meegeven aan een afbeelding in een attribuut. 
