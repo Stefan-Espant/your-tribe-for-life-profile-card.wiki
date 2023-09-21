@@ -1,29 +1,20 @@
 # Analyseren
 
 Als eerste heb ik de documentatie van SvelteKit erbij gepakt. Hoe installeer ik op de juiste wijze en hoe richt ik deze correct in?
-
+Voor het goed installeren gebruikte ik de volgende commando's `npm create svelte@latest` vervolgens installeerde ik node `npm init` `npm install` en tot slot de slice-machine van prismic: `npx @slicemachine/init@latest`
 
 # Ontwerpen
 
+Voor het ontwerpen had ik eerst nog wat schetsen gemaakt. 
 
 
 # Bouwen
-
-Voor het bouwen heb ik eerst in Prismic de content geplaatst. 
-Zo heb ik vijf velden geplaatst voor: `uid`, `title`, `img`, `paragraaf` & een `githubHandle`.
-
-Toen dat stond heb ik binnen mijn Svelte omgeving 
-
-<img width="720" alt="Schermafbeelding 2023-09-20 om 17 32 16" src="https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/17c73cfb-4cd2-4529-ae9c-2efe7a402f8b">
-
 <img width="805" alt="Schermafbeelding 2023-09-15 om 14 57 05" src="https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/21d3fb3a-830a-49c3-8bff-aa449dae7ab4">
 
 # Integreren
 
 Voor het deployen heb ik gebruik gemaakt van Vercel. 
-
-<img width="1512" alt="Schermafbeelding 2023-09-20 om 17 26 34" src="https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/cab2cca8-eb51-45ab-a4c6-3e4552131b70">
-
+Daarop 
 
 # Testen
 Voor het testen heb ik eerst `Pagespeed Insights` gebruikt.
