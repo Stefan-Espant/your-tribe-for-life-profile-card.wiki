@@ -9,7 +9,24 @@ Voor het ontwerpen had ik eerst nog wat schetsen gemaakt.
 
 
 # Bouwen
+Als eerst ontdekte ik dat in prismic afbeeldingen een `width` en `height` meegegeven kon worden. Die endpoints kon ik meegeven aan een afbeelding in een attribuut. 
+
 <img width="805" alt="Schermafbeelding 2023-09-15 om 14 57 05" src="https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/21d3fb3a-830a-49c3-8bff-aa449dae7ab4">
+
+In de html:
+```html
+<div data-slice-type={slice.slice_type} data-slice-variation={slice.variation}>
+	<img src={slice.primary.mainimage.url} alt={slice.primary.mainimage.alt} width={slice.primary.mainimage.dimensions.width} height={slice.primary.mainimage.dimensions.height} />
+</div>
+```
+
+## De slice-structuur
+
+Om mijn visitekaartje had ik vier slices aangemaakt: een GithubHandle, een titel, afbeelding en een korte paragraaf:
+
+![Schermafbeelding 2023-09-21 om 17 17 32](https://github.com/Stefan-Espant/your-tribe-for-life-profile-card/assets/89298385/58cfae2b-2c97-4039-a163-2995968e8a6d)
+
+
 
 # Integreren
 
